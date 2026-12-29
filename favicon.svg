@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<rect width="1000" height="1000" fill="#F4F8F9"/>
+<g transform="translate(115,150) scale(1.92)">
+    <defs>
+      <linearGradient id="nvq1light" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#2B4A6B"/><stop offset="1" stop-color="#132A44"/></linearGradient>
+      <linearGradient id="aqq1light" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#A9D3DE"/><stop offset="1" stop-color="#6FA9BA"/></linearGradient>
+    </defs>
+    
+    <polygon points="70,88 222,88 206,120 100,120 100,298 222,326 222,356 70,330" fill="url(#nvq1light)"/>
+    <rect x="124" y="146" width="76" height="152" fill="url(#aqq1light)"/>
+    <polygon points="226,150 310,120 310,300 226,282" fill="url(#nvq1light)"/>
+    <path fill-rule="evenodd" fill="url(#aqq1light)"
+      d="M252,108 L348,74 L348,350 L252,318 Z M276,130 L324,110 L324,316 L276,296 Z"/>
+    <polygon points="252,108 348,74 348,88 252,122" fill="#6FA9BA" opacity="0.55"/>
+    </g>
+</svg>
