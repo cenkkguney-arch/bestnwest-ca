@@ -47,6 +47,11 @@ h2{font-size:clamp(30px,4vw,46px);font-weight:400;line-height:1.15;margin-bottom
 .stat span{color:var(--mut);font-size:14px}
 .offer{background:linear-gradient(120deg,#16233a,#0d1420);color:#fff;text-align:center}
 .offer .big{font-size:clamp(34px,5vw,58px)} .offer .big em{color:var(--gold2)}
+.gal-full{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:40px;align-items:start}
+.gal-full img{width:100%;height:auto;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.proj-video{max-width:430px;margin:44px auto 0}
+.proj-video video{width:100%;height:auto;display:block;background:#0d1420}
+.credit{font-family:-apple-system,'Segoe UI',sans-serif;font-size:13px;color:var(--mut);text-align:center;margin-top:12px}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:40px}
 .gal img{height:280px;width:100%;object-fit:cover}
 .formwrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
