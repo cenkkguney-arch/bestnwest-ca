@@ -15,6 +15,22 @@
 <a class="btn" href="/quote/">Free Quote</a></header><div class="hero" style="min-height:62vh"><img class="bg" src="/images/ajax-1.jpg" alt="Ajax — Deck Enclosure">
 <div class="shade"></div><div class="in"><span class="tag">Project</span><h1>Ajax — Deck Enclosure</h1>
 <p>A raised deck enclosed in black aluminum and glass, with the rain gutter finished to match. The family gained a room that works from the first thaw to the last warm evening.</p><div class="cta"><a class="btn" href="/quote/">I want this too</a></div></div></div>
+<section><p class="kicker">Project video</p><h2>Watch the project video</h2><div class="proj-video"><video id="ajax-video" controls preload="none" playsinline poster="/images/ajax-1.jpg"></video>
+<script>
+(function(){var v=document.getElementById('ajax-video'),started=false;
+function load(){if(started)return;started=true;
+ fetch('/videos/ajax.parts').then(function(r){return r.text()}).then(function(n){
+  var parts=[],chain=Promise.resolve();
+  for(var i=0;i<parseInt(n);i++){(function(i){chain=chain.then(function(){
+   return fetch('/videos/ajax.part-'+String(i).padStart(3,'0')+'.b64')
+    .then(function(r){return r.text()}).then(function(t){parts[i]=t})})})(i)}
+  return chain.then(function(){return parts.join('')})}).then(function(b64){
+  var bin=atob(b64),bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  v.src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));v.play()})}
+v.addEventListener('click',load);v.addEventListener('play',load)})();
+</script>
+<p class="credit">Music: Good to Go by Josh Woodward (joshwoodward.com), CC BY 4.0</p></div></section>
 <section><p class="kicker">Gallery</p><h2>On site, as built</h2><div class="gal"><img src="/images/ajax-1.jpg" alt="Ajax — Deck Enclosure photo" loading="lazy"><img src="/images/ajax-2.jpg" alt="Ajax — Deck Enclosure photo" loading="lazy"><img src="/images/ajax-3.jpg" alt="Ajax — Deck Enclosure photo" loading="lazy"><img src="/images/ajax-4.jpg" alt="Ajax — Deck Enclosure photo" loading="lazy"></div></section>
 <section id="quote"><div class="formwrap">
 <div><p class="kicker">Free measurement</p><h2>Start with a photo and two numbers</h2>
