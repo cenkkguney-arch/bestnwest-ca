@@ -15,6 +15,22 @@
 <a class="btn" href="/quote/">Free Quote</a></header><div class="hero" style="min-height:62vh"><img class="bg" src="/images/uxbridge-1.jpg" alt="Uxbridge — Timber-Frame Glass Walls">
 <div class="shade"></div><div class="in"><span class="tag">Project</span><h1>Uxbridge — Timber-Frame Glass Walls</h1>
 <p>A timber-frame pavilion wrapped in full-height sliding glass. Every panel moves, so the whole building opens to the garden in summer and closes into a bright hall in winter.</p><div class="cta"><a class="btn" href="/quote/">I want this too</a></div></div></div>
+<section><p class="kicker">Project video</p><h2>Watch the project video</h2><div class="proj-video"><video id="uxbridge-video" controls preload="none" playsinline poster="/images/uxbridge-1.jpg"></video>
+<script>
+(function(){var v=document.getElementById('uxbridge-video'),started=false;
+function load(){if(started)return;started=true;
+ fetch('/videos/uxbridge.parts').then(function(r){return r.text()}).then(function(n){
+  var parts=[],chain=Promise.resolve();
+  for(var i=0;i<parseInt(n);i++){(function(i){chain=chain.then(function(){
+   return fetch('/videos/uxbridge.part-'+String(i).padStart(3,'0')+'.b64')
+    .then(function(r){return r.text()}).then(function(t){parts[i]=t})})})(i)}
+  return chain.then(function(){return parts.join('')})}).then(function(b64){
+  var bin=atob(b64),bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  v.src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));v.play()})}
+v.addEventListener('click',load);v.addEventListener('play',load)})();
+</script>
+<p class="credit">Music: This Is Everything by Josh Woodward (joshwoodward.com), CC BY 4.0</p></div></section>
 <section><p class="kicker">Gallery</p><h2>On site, as built</h2><div class="gal"><img src="/images/uxbridge-1.jpg" alt="Uxbridge — Timber-Frame Glass Walls photo" loading="lazy"><img src="/images/uxbridge-2.jpg" alt="Uxbridge — Timber-Frame Glass Walls photo" loading="lazy"><img src="/images/uxbridge-3.jpg" alt="Uxbridge — Timber-Frame Glass Walls photo" loading="lazy"><img src="/images/uxbridge-4.jpg" alt="Uxbridge — Timber-Frame Glass Walls photo" loading="lazy"></div></section>
 <section id="quote"><div class="formwrap">
 <div><p class="kicker">Free measurement</p><h2>Start with a photo and two numbers</h2>
